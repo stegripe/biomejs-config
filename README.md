@@ -24,6 +24,7 @@ This package requires BiomeJS Configuration File.
 ### Configuration
 
 Create an `biome.json/biome.jsonc` file in the root of your project and add the following code:
+
 ```json
 {
     "extends": ["@stegripe/biomejs-config"]
@@ -33,6 +34,7 @@ Create an `biome.json/biome.jsonc` file in the root of your project and add the 
 ### Extending Rules
 
 You can also extend specific rules by adding them to the `biome.json/biome.jsonc` file. For example:
+
 ```json
 {
     "extends": ["@stegripe/biomejs-config"],
